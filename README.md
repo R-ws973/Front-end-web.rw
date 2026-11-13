@@ -1,39 +1,49 @@
-# Front-end-web.rw
+# 프론트엔드 웹 학습 기록
 
-프론트엔드 개발자로 성장하기 위해 학습한 웹 애플리케이션 개발 과정을 정리하는 공간입니다.  
-단순히 UI를 구현하는 것을 넘어, 다른 개발자도 쉽게 이해하고 함께 기여할 수 있는 구조화된 문서와 설명을 지향합니다.
+React 컴포넌트와 웹 화면 구성을 연습한 수업 코드입니다. 완성된 서비스와 실습 중간 단계를 구분해 보관합니다.
 
-이 저장소는 프론트엔드 웹 개발을 학습하며 진행한 다양한 작업과 구현 내용을 정리합니다.  
-사용자 경험(UX)을 고려한 화면 설계, 컴포넌트 기반 아키텍처, 효율적인 상태 관리, 그리고 백엔드 API와의 데이터 연동 과정을 직접 기록하고 개선해 나갑니다.
+## 먼저 볼 코드
 
-또한, 오픈 소스 프로젝트에 기여할 수 있는 역량을 기르기 위해 모듈화된 코드 구조, 직관적인 커밋 기록, 명확한 문서화 습관을 함께 실천하는 것을 목표로 합니다.
+- [project_a](project_a/): React 앱과 영화 목록 컴포넌트 예제
+- [src3-3](src3-3/): Header, Nav, Article을 파일별 컴포넌트로 분리한 예제
+- [src3-4](src3-4/): Header, About, Projects, Footer로 구성한 화면
+- [src3-5](src3-5/) / [src3-6](src3-6/): 목록 컴포넌트를 포함한 후속 실습
 
----
+## 폴더 안내
 
-## 🛠 사용 기술
-* **Language:** HTML5 / CSS3 / JavaScript (ES6+)
-* **Framework / Library:** React / Vue.js (본인이 사용하는 프레임워크 선택)
-* **Styling:** SCSS / Tailwind CSS / Styled-Components
-* **Build Tool / Versoin Control:** Vite / Git & GitHub
+- [project1](project1/): package.json을 포함한 React 실습 앱
+- [project_a](project_a/): package.json을 포함한 React 실습 앱
+- [src3-1](src3-1/): 함수 컴포넌트 기본 구성
+- [src3-2](src3-2/): 한 파일에서 Header, Nav, Article 구성
+- [src3-3](src3-3/) 이후: 컴포넌트 분리와 화면 구성의 단계별 소스
 
----
+`src3-*` 폴더는 독립 실행용 package.json이 없는 소스 모음입니다. 그대로 `npm start`를 실행할 수 있는 앱과 구분해 열람하세요.
 
-## 📚 학습 및 구현 내용
-* **컴포넌트 기반 설계 (Component-Driven Design)**
-  * 재사용 가능한 UI 컴포넌트 분리 및 구조화
-  * 상태(State)와 Props를 활용한 효율적인 데이터 흐름 제어
-* **웹 표준 및 반응형 웹 구현**
-  * 시맨틱 태그를 활용한 웹 접근성 향상
-  * 다양한 디바이스 환경을 고려한 미디어 쿼리 및 레이아웃 대응
-* **프론트엔드와 백엔드 연결**
-  * Axios / Fetch API를 활용한 비동기 데이터 통신
-  * REST API 기반의 동적 데이터 렌더링 및 예외 처리
-* **GitHub를 활용한 코드 관리**
-  * 기능별 브랜치 전략 및 체계적인 커밋 컨벤션 준수
+## 기술과 실행 방법
 
----
+확인된 구성: JavaScript, React, CSS, react-scripts(Create React App).
+저장소 루트 대신 실행할 앱 폴더로 이동합니다.
 
-## 🎯 목표
-이 저장소의 목표는 단순히 화면 구동 코드를 저장하는 것이 아니라, **내가 작성한 인터페이스와 로직을 설명하고 개선하며, 타인이 쉽게 이해할 수 있는 형태의 유저 시나리오를 정리하는 것**입니다.
+```bash
+git clone https://github.com/R-ws973/Front-end-web.rw.git
+cd Front-end-web.rw/project_a
+npm ci
+npm start
+```
 
-앞으로 구현할 기능들을 지속적으로 업데이트하고 README 문서와 코드 설명을 보완하여, 오픈 소스 생태계와 웹 프론트엔드 개발에 입문하는 동료들에게 좋은 이정표이자 성장 동력이 되도록 발전시켜 나가겠습니다.
+`project1`도 해당 폴더의 package.json과 README를 확인한 뒤 실행합니다.
+빌드는 앱 폴더에서 `npm run build`, 테스트는 `npm test -- --watchAll=false`입니다.
+이 문서 정리에서는 기존 앱의 실행·테스트 통과 여부를 검증하지 않았습니다.
+
+## 열람 시 참고
+
+수업 예제와 연습 코드를 포함합니다. 제품 수준의 완성도나 모든 기능의 구현을 의미하지 않습니다.
+면접용 기록은 각 작업에 실제 변경 내용·고민한 점·확인 결과를 남깁니다.
+
+## 다음 정리 작업
+
+- [ ] 실습마다 실행 화면과 배운 점 추가
+- [ ] src3-* 예제별 실행 절차 정리
+- [ ] 대표 실습을 골라 입력 처리와 예외 상황 개선
+
+[작업 규칙](CONTRIBUTING.md)
